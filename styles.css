@@ -377,6 +377,7 @@ a:hover {
 }
 .client-logo {
   min-width: 90px;
+  width: auto;
   height: 90px;
   border-radius: 8px;
   background: var(--mist-2);
